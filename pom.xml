@@ -10,15 +10,15 @@
 
     <groupId>uk.gov.moj.cpp.staging.pubhub</groupId>
     <artifactId>stagingpubhub</artifactId>
-    <version>17.0.39-SNAPSHOT</version>
+    <version>17.0.39-CHD-2208-SNAPSHOT</version>
 
     <packaging>pom</packaging>
     <name>stagingpubhub</name>
 
     <properties>
         <sjp.version>17.103.166</sjp.version>
-        <referencedata.version>17.104.141</referencedata.version>
-        <coredomain.version>17.103.14</coredomain.version>
+        <referencedata.version>17.104.149</referencedata.version>
+        <coredomain.version>17.104.7-CHD-2208-SNAPSHOT</coredomain.version>
         <results.version>17.0.2</results.version>
 
         <!-- WARNING - these are old libraries, some of whom are obsolete and have security vulnerabilities - update and move to common-bom -->
